@@ -1,0 +1,3 @@
+var e=`/** A closed book standing up, around 0, 0, about 200 by 260. */
+export const Tome = ({ fill = '#a9362f' }: { fill?: string }) => <g><path d="M-92 -120H84V120H-92Z" fill="#f1e7cf" /><path d="M84 -108H-70M84 108H-70" stroke="#cdbd98" strokeWidth="6" /><path d="M-100 -130H78V112H-84Q-100 112 -100 128Z" fill={fill} /><path d="M-100 128Q-100 112 -84 112H78V130H-84" fill="#f1e7cf" stroke={fill} strokeWidth="9" /><path d="M-74 -130V112" stroke="#0004" strokeWidth="7" /><rect x="-54" y="-106" width="112" height="194" fill="none" stroke="#e9c777" strokeWidth="6" /><path d="M-26 -52Q-20 -82 4 -82Q36 -82 34 -52Q32 -30 8 -18V6M8 34v.1" stroke="#e9c777" strokeWidth="19" strokeLinecap="round" fill="none" /></g>
+`;export{e as default};

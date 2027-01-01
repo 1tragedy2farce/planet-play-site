@@ -1,0 +1,3 @@
+var e=`/** A slice of baloney around 0, 0, 200 across. */
+export const Slice = ({ face }: { face?: boolean }) => <g><circle r="98" fill="#b9444f" /><circle r="88" fill="#f09aa0" />{[[-50, -34, 9], [36, -56, 7], [58, 20, 10], [-20, 60, 8], [-64, 22, 6], [10, -20, 5], [30, 62, 6]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill="#fbd0cf" />)}{face && <g><circle cx="-28" cy="-12" r="11" fill="#3a1216" /><circle cx="30" cy="-12" r="11" fill="#3a1216" /><path d="M-46 -40l28 8M50 -44l-26 12" stroke="#3a1216" strokeWidth="8" strokeLinecap="round" /><path d="M-34 24Q4 58 38 16" stroke="#3a1216" strokeWidth="9" fill="none" strokeLinecap="round" /></g>}</g>
+`;export{e as default};

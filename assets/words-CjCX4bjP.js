@@ -1,0 +1,5 @@
+var e=`/** Simple words to start from. */
+export const SEEDS: string[] = ['Apple', 'River', 'Shoe', 'Moon', 'Bread', 'Window', 'Tiger', 'Bridge', 'Rain', 'Button', 'Train', 'Garden', 'Candle', 'Mirror', 'Pocket', 'Island', 'Drum', 'Pepper', 'Kite', 'Engine', 'Blanket', 'Lemon', 'Castle', 'Whistle', 'Snow', 'Ladder', 'Honey', 'Clock', 'Feather', 'Market']
+/** Growth for previews and tests. */
+export const SPROUTS: string[] = ['pie', 'bank robbery', 'horn section', 'landing gear', 'crumbs', 'shopping spree', 'stripes', 'club sandwich', 'check', 'mashing contest', 'of thought', 'gnome army', 'light dinner', 'selfie', 'money', 'hopping', 'solo', 'spray tan', 'string cheese', 'trouble', 'fort', 'juice cleanse', 'in the sky', 'blower', 'ball fight', 'to success', 'moon', 'tower of power', 'boa constrictor', 'research', 'department', 'on ice', 'emergency', 'festival', 'pants', 'of doom', 'for beginners', 'whisperer', 'insurance', 'karaoke']
+`;export{e as default};

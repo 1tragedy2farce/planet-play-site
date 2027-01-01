@@ -1,0 +1,1 @@
+export{QuickJSAsyncWASMModule}from"./dist-CK4vWCAc.js";

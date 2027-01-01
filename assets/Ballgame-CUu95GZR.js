@@ -1,0 +1,4 @@
+var e=`export const Baseball = () => <g><circle r="96" fill="#fbf5e6" stroke="#d8cbae" strokeWidth="4" /><path d="M-62 -73Q-8 0 -62 73M62 -73Q8 0 62 73" fill="none" stroke="#c8372d" strokeWidth="7" /><path d="M-58 -46l22 -8M-47 -20l24 -4M-43 6l24 2M-48 32l22 8M58 -46l-22 -8M47 -20l-24 -4M43 6l-24 2M48 32l-22 8" stroke="#c8372d" strokeWidth="6" strokeLinecap="round" /></g>
+/** A bat with its knob at 0, 0, pointing up, 420 long. */
+export const Bat = () => <g><path d="M-11 0C-12 -120 -34 -220 -34 -350Q-34 -420 0 -420T34 -350C34 -220 12 -120 11 0Z" fill="#d99a52" stroke="#7a4a1f" strokeWidth="6" /><path d="M-12 -110L-11 0H11L12 -110Z" fill="#23303c" /><ellipse cy="4" rx="21" ry="12" fill="#b87a37" stroke="#7a4a1f" strokeWidth="6" /><path d="M-16 -370Q-12 -240 -2 -170" stroke="#f3c98d" strokeWidth="8" fill="none" strokeLinecap="round" /></g>
+`;export{e as default};

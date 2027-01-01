@@ -1,0 +1,1 @@
+import{mn as e}from"./controllers-DEyFi_ts.js";`serviceWorker`in navigator&&navigator.serviceWorker.register(`${e}/sw.js`,{scope:`${e}/`}).catch(e=>console.warn(`Offline use is not available.`,e));

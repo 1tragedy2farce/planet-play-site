@@ -1,0 +1,40 @@
+{
+  "version": "0.2.20",
+  "files": [
+    {
+      "os": "mac",
+      "name": "Apple silicon",
+      "note": "M1 or newer",
+      "url": "https://github.com/1tragedy2farce/planet-play-site/releases/download/v0.2.20/Planet-Play-0.2.20-mac-arm64.dmg",
+      "bytes": 125992137
+    },
+    {
+      "os": "mac",
+      "name": "Intel",
+      "note": "Older Macs",
+      "url": "https://github.com/1tragedy2farce/planet-play-site/releases/download/v0.2.20/Planet-Play-0.2.20-mac-x64.dmg",
+      "bytes": 133279643
+    },
+    {
+      "os": "windows",
+      "name": "Windows",
+      "note": "Installer",
+      "url": "https://github.com/1tragedy2farce/planet-play-site/releases/download/v0.2.20/Planet-Play-0.2.20-windows-x64.exe",
+      "bytes": 125469713
+    },
+    {
+      "os": "linux",
+      "name": "AppImage",
+      "note": "Any distribution",
+      "url": "https://github.com/1tragedy2farce/planet-play-site/releases/download/v0.2.20/Planet-Play-0.2.20-linux-x86_64.AppImage",
+      "bytes": 132333126
+    },
+    {
+      "os": "linux",
+      "name": "Debian package",
+      "note": "Ubuntu, Debian and Mint",
+      "url": "https://github.com/1tragedy2farce/planet-play-site/releases/download/v0.2.20/Planet-Play-0.2.20-linux-amd64.deb",
+      "bytes": 106842644
+    }
+  ]
+}

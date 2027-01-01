@@ -1,0 +1,36 @@
+var e=`/** Words that do not exist, with stand-in entries for previews, tests and quiet groups. */
+export interface Coinage { word: string; kind: string; definition: string; synonym: string; sentence: string }
+const w = (word: string, kind: string, definition: string, synonym: string, sentence: string): Coinage => ({ word, kind, definition, synonym, sentence })
+export const WORDS: Coinage[] = [
+  w('Flumbus', 'noun', 'The panic of hearing your own voice on a recording', 'Echodread', 'He played the message back and sank into a deep echodread.'),
+  w('Snorple', 'verb', 'To laugh while drinking and regret it', 'Gigglespill', 'Please do not make me gigglespill during the wedding speech.'),
+  w('Quibberish', 'noun', 'An argument about something nobody cares about', 'Pointlock', 'Dinner ended in a two-hour pointlock about spoons.'),
+  w('Wuzzlefoot', 'noun', 'A person who always walks slightly too slowly in front of you', 'Pathplug', 'I missed the train because of a pathplug with a suitcase.'),
+  w('Gribbled', 'adjective', 'Slightly damp for no reason you can name', 'Mystimoist', 'Why is my sleeve mystimoist?'),
+  w('Blonkety', 'adjective', 'Looking expensive but falling apart', 'Glamshackle', 'What a glamshackle hotel, the chandelier is holding up the roof.'),
+  w('Trundlewick', 'noun', 'The last person still at a party', 'Lingerlump', 'At three in the morning the lingerlump asked for more crisps.'),
+  w('Yarp', 'verb', 'To say yes without having listened', 'Nodfib', 'I nodfibbed and now I own a boat.'),
+  w('Squonsel', 'noun', 'A secret meeting between birds', 'Plotflock', 'There is a plotflock on the roof again, hide the bread.'),
+  w('Dworf', 'verb', 'To pretend that you meant to trip', 'Stumblestyle', 'She stumblestyled straight into a little dance.'),
+  w('Pebberation', 'noun', 'The feeling that you left the oven on', 'Stovefear', 'Halfway to Spain the stovefear set in.'),
+  w('Mimsical', 'adjective', 'Charming in a way that is also annoying', 'Adorritating', 'His adorritating ukulele woke the whole street.'),
+  w('Crumpterous', 'adjective', 'Full of confidence and completely wrong', 'Certainsane', 'The certainsane tour guide led us into a cupboard.'),
+  w('Hobnackle', 'noun', 'A tool that only grandfathers own', 'Shedmystery', 'Hand me the shedmystery, the squeaky one.'),
+  w('Zindle', 'verb', 'To open the fridge again in case something new has appeared', 'Hopepeek', 'I have hopepeeked four times and it is still just mustard.'),
+  w('Frappish', 'adjective', 'Dressed for completely the wrong weather', 'Coatless', 'Coatless as ever, she met the blizzard in sandals.'),
+  w('Gloamwort', 'noun', 'The strange smell at the back of a wardrobe', 'Sockghost', 'We called somebody about the sockghost.'),
+  w('Skerfuddle', 'noun', 'A plan made by five people at once', 'Brainpile', 'The brainpile ended with us in the wrong country.'),
+  w('Oblongate', 'verb', 'To make a short story much too long', 'Yarnstretch', 'He yarnstretched the parking ticket into a trilogy.'),
+  w('Plinth-hearted', 'adjective', 'Impossible to impress', 'Shrugproof', 'My shrugproof aunt watched the fireworks and sighed.'),
+  w('Bibbernosh', 'noun', 'A meal eaten standing up', 'Sinksnack', 'Tonight’s sinksnack is cold noodles.'),
+  w('Fandoozle', 'verb', 'To fix something by hitting it', 'Thumpmend', 'Thumpmend the printer once more.'),
+  w('Lurgle', 'noun', 'The noise a stomach makes in a silent room', 'Gutgossip', 'My gutgossip spoiled the minute’s silence.'),
+  w('Antiquibble', 'noun', 'A person who agrees with everything', 'Yesblanket', 'Do not ask him, he is a yesblanket.'),
+  w('Wobbish', 'adjective', 'Almost ready to stand up from the sofa', 'Upcoming', 'I have been upcoming since noon.'),
+  w('Grumbleton', 'noun', 'The first person awake on a holiday', 'Dawnbore', 'The dawnbore had already cleaned the barbecue.'),
+  w('Spriffle', 'verb', 'To wave at somebody who was not waving at you', 'Misgreet', 'I misgreeted a mannequin.'),
+  w('Fernacious', 'adjective', 'Dangerously fond of houseplants', 'Leafstruck', 'Leafstruck, he read bedtime stories to the ferns.'),
+  w('Doppelgrumble', 'noun', 'A bad mood caught from somebody else', 'Frownfection', 'The whole office came down with frownfection.'),
+  w('Jibbermost', 'adverb', 'With far more enthusiasm than skill', 'Karaokely', 'He plastered the wall karaokely.'),
+]
+`;export{e as default};

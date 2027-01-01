@@ -1,0 +1,26 @@
+var e=`/** Odd things to draw. All written for this game. */
+export const PHRASES: string[] = [
+  'a goose with a grudge', 'soup for one giant', 'the world’s laziest superhero', 'a wizard stuck in traffic', 'grandma’s secret tunnel', 'a snowman on holiday', 'an octopus doing the dishes', 'cheese with commitment issues', 'a very polite burglar', 'the last sock on Earth',
+  'a haunted sandwich', 'a horse at the dentist', 'breakfast in a volcano', 'a pigeon in charge', 'moon customer service', 'a knight afraid of ducks', 'a cactus that wants a hug', 'homework for dragons', 'an escaped haircut', 'two crabs in a trench coat',
+  'a duel with umbrellas', 'a bear reading bedtime stories', 'a robot’s first ice cream', 'the queen’s skateboard', 'an onion making others cry', 'a pirate with a parking ticket', 'a snail winning a race', 'a cloud with a day job', 'the wrong end of a unicorn', 'a banana in disguise',
+  'a mummy who ran out of wrap', 'an elephant on a diet of one pea', 'a tiny mayor', 'a ghost scared of the dark', 'the inside of a teacher’s bag', 'a giraffe in a short car', 'spaghetti escaping', 'a sleepwalking statue', 'a vampire at the beach', 'an angry birthday cake',
+  'a fish with a driving licence', 'the first caveman selfie', 'a shark at the bank', 'a yeti’s summer job', 'an alien buying socks', 'a chicken crossing the galaxy', 'a mouse with a mansion', 'a very long goodbye', 'two trees gossiping', 'a hedgehog balloon party',
+  'a submarine full of cats', 'a bee with bad directions', 'the king of leftovers', 'an owl working mornings', 'a tuba solo in the library', 'a mermaid on stilts', 'the loudest whisper', 'a potato on a throne', 'a penguin selling fridges', 'a dog who wrote a novel',
+  'an invisible zebra', 'the slowest rollercoaster', 'a cow over the wrong moon', 'a bald lion', 'a secret handshake with a crab', 'a sneeze heard from space', 'a lonely left shoe', 'a scarecrow with too many friends', 'the tooth fairy’s warehouse', 'a volcano with hiccups',
+  'a walrus at a spa', 'rush hour for ants', 'a genie in a lunchbox', 'a clown’s day off', 'the bottom of a lost suitcase', 'a turtle with a jetpack', 'an egg’s worst nightmare', 'a moose in an elevator', 'a sword made of bread', 'an unhappy trampoline',
+  'a kangaroo with too much luggage', 'the abominable gardener', 'a wasp apologising', 'a race between two sofas', 'a frog prince’s regret', 'a piano falling politely', 'a worm in a fancy hat', 'the ghost of a pizza', 'a lighthouse with stage fright', 'a llama on the phone',
+  'an iguana’s wedding', 'a monster under the wrong bed', 'a sheep counting people', 'a cowboy riding a vacuum cleaner', 'the dog that caught the car', 'a raccoon with a business plan', 'a teapot with a temper', 'a fortune teller who is always wrong', 'a bat in a bright pink cave', 'a ladder to nowhere',
+  'a cat judging your outfit', 'a dentist for sharks', 'the moon’s alarm clock', 'a heroic garden gnome', 'a badly trained magician', 'a squirrel’s retirement fund', 'a romantic dinner for spiders', 'a rubber duck in a storm', 'a flamingo standing on principle', 'an astronaut who forgot the keys',
+  'a hamster running the power plant', 'an exploding casserole', 'a camel in the rain', 'the smallest marching band', 'a spoon in love with a fork', 'a crocodile with a tiny handbag', 'a statue that needs the bathroom', 'a pancake landing on the ceiling', 'a lost tourist in a maze of hedges', 'a dinosaur discovering email',
+]
+
+/** Odd things about a friend. \`{}\` becomes the name of another player. */
+export const ABOUT: string[] = [
+  '{} losing to a toaster', '{} on a date with a cactus', '{} teaching geese to drive', 'the statue of {}', '{} as a bedtime monster', '{} stuck in a jumper', '{} arguing with the moon', '{} riding an angry sofa', 'the museum of {}', '{} eating soup with a fork',
+  '{} meets a bigger {}', '{} scaring a ghost', '{} at a party for cats', '{} hiding behind a lamp', '{} versus one wasp', '{} in a very small boat', '{} as a garden gnome', '{} sneezing off a hat', '{} waking a dragon', '{} inventing the wheel',
+  '{} the loudest librarian', '{} juggling hot potatoes', '{} on a runaway shopping trolley', '{} raised by pigeons', '{} selling sand in the desert', '{} doing a handstand in the rain', '{} caught with the last biscuit', '{} walking a lobster', '{} as an opera singer', '{} trying to fold a map',
+  '{} with spaghetti for hair', '{} in a staring contest with an owl', '{} building a snow castle indoors', '{} as the tooth fairy', '{} outrunning a cheese', '{} dancing with a broom', '{} stuck in a revolving door', '{} conducting frogs', '{} as a superhero with a cold', '{} finding a shoe in the soup',
+  'the birthday cake that ate {}', 'a robot copy of {}', '{} tickling a shark', '{} on the cover of a magazine for sheep', '{} blown away by an umbrella', '{} knitting for an octopus', '{} as a knight on a goat', '{} talking to plants that answer', '{} late for the moon bus', '{} being carried off by ants',
+  '{} winning a pie fight', '{} chased by balloons', '{} in a bath full of ducks', '{} asleep on a camel', '{} as a mermaid at work', '{} versus the vending machine', '{} giving a speech to penguins', '{} wearing every coat', '{} as a cloud', '{} learning to hula hoop',
+]
+`;export{e as default};

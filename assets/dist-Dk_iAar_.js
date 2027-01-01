@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/emscripten-module-Q67P5WYC-CgNBAQH4.js","assets/controllers-DEyFi_ts.js","assets/controllers-BHnvGWZW.css"])))=>i.map(i=>d[i]);
+import{Hr as e}from"./controllers-DEyFi_ts.js";var t={type:`sync`,importFFI:()=>e(()=>import(`./ffi-4V2b7xu3.js`).then(e=>()=>e.QuickJSFFI),[]),importModuleLoader:()=>e(()=>import(`./emscripten-module-Q67P5WYC-CgNBAQH4.js`).then(e=>()=>e.default),__vite__mapDeps([0,1,2]))};export{t as default};
